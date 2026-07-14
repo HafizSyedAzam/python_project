@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block title %}AI Chatbot - About{% endblock %}
+
+{% block content %}
+<div class="about-page" style="max-width: 900px; margin: 0 auto; padding: 40px 20px;">
+    <div class="about-header" style="text-align: center; margin-bottom: 48px;">
+        <h1 style="font-size: 42px; font-weight: 800; background: linear-gradient(135deg, var(--primary-blue), var(--primary-purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 12px;">
+            About AI Chatbot
+        </h1>
+        <p style="color: var(--text-secondary); font-size: 18px; max-width: 600px; margin: 0 auto;">
+            A modern, private, and powerful AI chatbot built with cutting-edge technology
+        </p>
+    </div>
+
+    <div class="about-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 40px;">
+        <div class="about-card" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(20px); border-radius: 16px; padding: 24px; border: 1px solid rgba(255, 255, 255, 0.1);">
+            <div style="font-size: 32px; margin-bottom: 12px;">🎯</div>
+            <h3 style="font-weight: 600; margin-bottom: 8px;">Our Mission</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+                To provide accessible, private, and intelligent AI conversations that empower users while maintaining complete data privacy.
+            </p>
+        </div>
+        <div class="about-card" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(20px); border-radius: 16px; padding: 24px; border: 1px solid rgba(255, 255, 255, 0.1);">
+            <div style="font-size: 32px; margin-bottom: 12px;">🔒</div>
+            <h3 style="font-weight: 600; margin-bottom: 8px;">Privacy First</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+                All conversations are stored locally. No data is sent to external servers. Your privacy is our top priority.
+            </p>
+        </div>
+        <div class="about-card" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(20px); border-radius: 16px; padding: 24px; border: 1px solid rgba(255, 255, 255, 0.1);">
+            <div style="font-size: 32px; margin-bottom: 12px;">🧠</div>
+            <h3 style="font-weight: 600; margin-bottom: 8px;">Powered by Ollama</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+                Leveraging the power of local LLMs including Llama 3, Mistral, Gemma, and more, all running on your machine.
+            </p>
+        </div>
+        <div class="about-card" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(20px); border-radius: 16px; padding: 24px; border: 1px solid rgba(255, 255, 255, 0.1);">
+            <div style="font-size: 32px; margin-bottom: 12px;">🚀</div>
+            <h3 style="font-weight: 600; margin-bottom: 8px;">Modern Stack</h3>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+                Built with Flask, JavaScript, and modern web technologies for a seamless, responsive experience.
+            </p>
+        </div>
+    </div>
+
+    <div class="tech-stack" style="background: rgba(255, 255, 255, 0.03); border-radius: 16px; padding: 32px; border: 1px solid rgba(255, 255, 255, 0.06); margin-bottom: 40px;">
+        <h2 style="text-align: center; margin-bottom: 24px; font-size: 28px;">Technology Stack</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px;">
+            <div style="text-align: center; padding: 16px; background: rgba(255, 255, 255, 0.03); border-radius: 12px;">
+                <div style="font-size: 28px;">🐍</div>
+                <div style="font-weight: 500;">Python</div>
+                <div style="font-size: 13px; color: var(--text-secondary);">Flask</div>
+            </div>
+            <div style="text-align: center; padding: 16px; background: rgba(255, 255, 255, 0.03); border-radius: 12px;">
+                <div style="font-size: 28px;">🌐</div>
+                <div style="font-weight: 500;">HTML5</div>
+                <div style="font-size: 13px; color: var(--text-secondary);">CSS3</div>
+            </div>
+            <div style="text-align: center; padding: 16px; background: rgba(255, 255, 255, 0.03); border-radius: 12px;">
+                <div style="font-size: 28px;">⚡</div>
+                <div style="font-weight: 500;">JavaScript</div>
+                <div style="font-size: 13px; color: var(--text-secondary);">ES6</div>
+            </div>
+            <div style="text-align: center; padding: 16px; background: rgba(255, 255, 255, 0.03); border-radius: 12px;">
+                <div style="font-size: 28px;">🤖</div>
+                <div style="font-weight: 500;">Ollama</div>
+                <div style="font-size: 13px; color: var(--text-secondary);">Local AI</div>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center; padding: 24px 0;">
+        <h3 style="font-weight: 600; margin-bottom: 8px;">Version 1.0.0</h3>
+        <p style="color: var(--text-secondary);">
+            Open source, community-driven, and constantly improving.
+        </p>
+        <div style="margin-top: 16px; display: flex; gap: 12px; justify-content: center;">
+            <a href="{{ url_for('chat_page') }}" class="btn btn-primary" style="padding: 10px 24px; border-radius: 8px; text-decoration: none; background: linear-gradient(135deg, var(--primary-blue), var(--primary-purple)); color: white; font-weight: 500;">Try It Now</a>
+            <a href="{{ url_for('contact') }}" class="btn btn-secondary" style="padding: 10px 24px; border-radius: 8px; text-decoration: none; background: rgba(255,255,255,0.05); color: var(--text-primary); border: 1px solid rgba(255,255,255,0.1); font-weight: 500;">Contact Us</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

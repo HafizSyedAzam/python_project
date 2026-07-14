@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+
+{% block title %}AI Chatbot - Home{% endblock %}
+
+{% block content %}
+<div class="home-page">
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="glow-orb glow-orb-1"></div>
+            <div class="glow-orb glow-orb-2"></div>
+            <div class="glow-orb glow-orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-pulse">✨</span>
+                Powered by Local AI
+            </div>
+            <h1 class="hero-title">
+                <span class="gradient-text">Intelligent Conversations</span>
+                <br>At Your Fingertips
+            </h1>
+            <p class="hero-description">
+                Experience the power of AI with complete privacy. 
+                Your data stays local, your conversations stay yours.
+            </p>
+            <div class="hero-actions">
+                <a href="{{ url_for('chat_page') }}" class="btn btn-primary btn-large">
+                    Start Chatting
+                    <span class="btn-icon">→</span>
+                </a>
+                <a href="{{ url_for('about') }}" class="btn btn-secondary btn-large">
+                    Learn More
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Private & Local</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">⚡</span>
+                    <span class="stat-label">Lightning Fast</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">🔒</span>
+                    <span class="stat-label">Secure</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="section-header">
+            <h2>Why Choose Our AI Chatbot?</h2>
+            <p>Experience the future of conversational AI with cutting-edge features</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Complete Privacy</h3>
+                <p>All data stays on your local machine. No external API calls, no data sharing.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Fast & Responsive</h3>
+                <p>Powered by Ollama, delivering instant responses with low latency.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>Modern Interface</h3>
+                <p>Beautiful glassmorphism design with smooth animations and dark theme.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>Responsive Design</h3>
+                <p>Perfect experience on desktop, tablet, and mobile devices.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <h3>Multiple Models</h3>
+                <p>Switch between Llama, Mistral, Gemma, and more Ollama models.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📝</div>
+                <h3>Rich Features</h3>
+                <p>Markdown rendering, code highlighting, chat export, and more.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Start?</h2>
+            <p>Join thousands of users enjoying private, intelligent conversations.</p>
+            <a href="{{ url_for('chat_page') }}" class="btn btn-primary btn-large">
+                Get Started Now
+                <span class="btn-icon">→</span>
+            </a>
+        </div>
+    </section>
+</div>
+{% endblock %}

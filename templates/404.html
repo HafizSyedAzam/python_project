@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Page Not Found{% endblock %}
+
+{% block content %}
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 60vh; text-align: center; padding: 40px 20px;">
+    <div style="font-size: 120px; line-height: 1; margin-bottom: 20px;">404</div>
+    <h1 style="font-size: 36px; font-weight: 700; margin-bottom: 12px;">Page Not Found</h1>
+    <p style="color: var(--text-secondary); font-size: 18px; max-width: 500px; margin-bottom: 30px;">
+        Oops! The page you're looking for doesn't exist or has been moved.
+    </p>
+    <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
+        <a href="{{ url_for('home') }}" class="btn btn-primary" style="padding: 12px 24px; border-radius: 8px; text-decoration: none; background: linear-gradient(135deg, var(--primary-blue), var(--primary-purple)); color: white; font-weight: 500;">🏠 Go Home</a>
+        <a href="{{ url_for('chat_page') }}" class="btn btn-secondary" style="padding: 12px 24px; border-radius: 8px; text-decoration: none; background: rgba(255,255,255,0.05); color: var(--text-primary); border: 1px solid rgba(255,255,255,0.1); font-weight: 500;">💬 Go to Chat</a>
+    </div>
+</div>
+{% endblock %}
